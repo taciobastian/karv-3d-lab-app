@@ -1,6 +1,6 @@
 <div align="center">
 
-# KARV 3D LAB
+# KARV 3D • LAB
 
 **Refine arquivos 3MF para a sua Anycubic Kobra — direto no navegador, sem instalar nada.**
 
@@ -12,7 +12,7 @@
 
 ## O que é
 
-O **Karv 3D Lab** é uma ferramenta web gratuita que prepara arquivos **3MF** para impressoras **Anycubic Kobra** usando o **Anycubic Slicer Next**. Ele limpa e adapta projetos vindos de qualquer origem (outras marcas, outros fatiadores, arquivos baixados da internet) para a sua máquina, com valores de fábrica e limites de segurança — para você fatiar com confiança.
+O **Karv 3D • Lab** é uma ferramenta web gratuita que prepara arquivos **3MF** para impressoras **Anycubic Kobra** usando o **Anycubic Slicer Next**. Ele limpa e adapta projetos vindos de qualquer origem (outras marcas, outros fatiadores, arquivos baixados da internet) para a sua máquina, com valores de fábrica e limites de segurança — para você fatiar com confiança.
 
 Roda **100% no seu navegador**: nenhum arquivo é enviado para servidor, e seus dados (calibrações, histórico, aprendizados) ficam no seu computador.
 
@@ -54,7 +54,7 @@ O Karv **não fatia** e **não modela**: ele prepara o projeto e os perfis, e o 
 
 ## Requisitos
 
-Um computador com navegador moderno (Chrome, Edge, Firefox ou Safari atualizados) e o Anycubic Slicer Next para fatiar o resultado.
+Um computador com navegador moderno (Chrome, Edge, Firefox ou Safari atualizados) e o Anycubic Slicer Next ou outro fatiador para fatiar o resultado.
 
 ## Licença
 
@@ -80,7 +80,7 @@ Dúvidas, sugestões e relatos de impressão: abra uma [issue](../../issues) nes
 
 </div>
 
-**Karv 3D Lab** is a free web tool that prepares **3MF** files for **Anycubic Kobra** printers using **Anycubic Slicer Next**. It cleans and adapts projects from any source (other brands, other slicers, files downloaded from the internet) to your machine, using factory values and safety limits — so you can slice with confidence.
+**Karv 3D • Lab** is a free web tool that prepares **3MF** files for **Anycubic Kobra** printers using **Anycubic Slicer Next**. It cleans and adapts projects from any source (other brands, other slicers, files downloaded from the internet) to your machine, using factory values and safety limits — so you can slice with confidence.
 
 It runs **100% in your browser**: no file is uploaded anywhere, and your data (calibrations, history, learnings) stays on your computer.
 
