@@ -72,7 +72,7 @@ Dúvidas, sugestões e relatos de impressão: abra uma [issue](../../issues) nes
 
 <div align="center">
 
-# KARV 3D LAB (English)
+# KARV 3D • LAB (English)
 
 **Refine 3MF files for your Anycubic Kobra — right in your browser, nothing to install.**
 
