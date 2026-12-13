@@ -94,4 +94,14 @@ It runs **100% in your browser**: no file is uploaded anywhere, and your data (c
 
 Karv does **not** slice and does **not** model: it prepares the project and profiles, and Anycubic Slicer Next does the slicing.
 
-**License:** proprietary, all rights reserved — see [LICENSE](LICENSE). Questions and print reports: open an [issue](../../issues).
+**Requirements:** a computer with a modern browser (up-to-date Chrome, Edge, Firefox or Safari) and Anycubic Slicer Next or another slicer to slice the result.
+
+**License:** proprietary, all rights reserved — see [LICENSE](LICENSE).
+
+**Contact and support:**
+
+- Site: https://bit.ly/karv3dlab
+- Instagram: [www.instagram.com/karv3dlab](https://www.instagram.com/karv3dlab/)
+- E-mail: karv3dlab@gmail.com
+
+Questions, suggestions and print reports: open an [issue](../../issues) in this repository or reach out through the channels above.
