@@ -56,6 +56,10 @@ O Karv **não fatia** e **não modela**: ele prepara o projeto e os perfis, e o 
 
 Um computador com navegador moderno (Chrome, Edge, Firefox ou Safari atualizados) e o Anycubic Slicer Next ou outro fatiador para fatiar o resultado.
 
+## Uso responsável
+
+O KARV 3D • LAB trabalha com os valores oficiais de fábrica e os limites de segurança de cada impressora, e bloqueia a exportação quando algo sai desses limites. A conferência final no fatiador e a decisão de imprimir são sempre suas, como em qualquer ferramenta de preparação. Nos modelos piloto, que ainda aguardam impressões relatadas pela comunidade, recomendamos uma peça de teste e acompanhar a primeira impressão.
+
 ## Licença
 
 Software proprietário — todos os direitos reservados. Veja [LICENSE](LICENSE).
@@ -95,6 +99,8 @@ It runs **100% in your browser**: no file is uploaded anywhere, and your data (c
 Karv does **not** slice and does **not** model: it prepares the project and profiles, and Anycubic Slicer Next does the slicing.
 
 **Requirements:** a computer with a modern browser (up-to-date Chrome, Edge, Firefox or Safari) and Anycubic Slicer Next or another slicer to slice the result.
+
+**Responsible use:** KARV 3D • LAB works with each printer's official factory values and safety limits, and blocks export when something falls outside those limits. The final check in the slicer and the decision to print are always yours, as with any preparation tool. For pilot models, which are still awaiting prints reported by the community, we recommend a test part and keeping an eye on the first print.
 
 **License:** proprietary, all rights reserved — see [LICENSE](LICENSE).
 
